@@ -34,7 +34,7 @@ class Developer:
     motto: str = "Ellavarodum Sneham mathram ❤️"  # "Only love to everyone"
 
     focus_areas: List[str] = field(default_factory=lambda: [
-        "Building scalable Telegram bots serving thousands of students",
+        "Building scalable Telegram-WhatsApp bots serving thousands of students",
         "Developing async Python microservices, web scrapers & automation",
         "Embedded system and Designing"
         "Bridging embedded systems (ECE/Robotics) with modern software",
