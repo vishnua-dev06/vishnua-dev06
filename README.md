@@ -97,7 +97,7 @@ A selection of projects I’ve built or worked on. Visit the repositories for so
 <a href="https://github.com/vishnua-dev06"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnua-dev06&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" /></a>
 
 <img src="https://streak-stats.demolab.com?user=vishnua-dev06&theme=transparent&hide_border=true" alt="GitHub contribution streak" width="70%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnua-dev06&theme=github-compact&hide_border=true" alt="GitHub activity graph" width="100%" />
+<img src="https://gitshine.com/graph?username=vishnua-dev06&theme=github-compact&hide_border=true" alt="GitHub activity graph" width="100%" />
 
 </div>
 
