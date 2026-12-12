@@ -83,7 +83,7 @@ A selection of projects I’ve built or worked on. Visit the repositories for so
 
 - 🥇 **EXODUS Hack-Jam 2026** — Winner.
 - 🏆 **GEARUP Smart Parking System** — First place in Semester 1 project presentation.
-- 🚀 Participated in **XCEPTHON ’26** and **Build With AI 2026**.
+- 🚀 Interested in participating in future hackathons, developer events, and AI-focused buildathons.
 - 🎯 **ISTE ECE Sub-Panel 2026** — Event Coordinator.
 - 🔧 Attended an **IEEE ESP32 Hands-On Workshop** at GEC Thrissur.
 
